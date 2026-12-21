@@ -1,0 +1,207 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 40px;
+    background: #14213d;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #ffb627;
+}
+
+header {
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: #1d3b66;
+    background-image: url("images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+h1,
+header p {
+    animation: upar 1.5s;
+}
+
+@keyframes upar {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+}
+
+.search {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 80%;
+    margin: -45px auto 0;
+    position: relative;
+    padding: 18px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.search button {
+    background: #14213d;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 24px;
+}
+
+main {
+    padding: 40px;
+    text-align: center;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.card {
+    width: 280px;
+    padding-bottom: 10px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transition: 0.4s;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.search button:hover {
+    background: #ffb627;
+    color: black;
+}
+
+body:has(option[value="Manali"]:checked) .card:not(:has(img[alt="Manali"])),
+body:has(option[value="Goa"]:checked) .card:not(:has(img[alt="Goa"])),
+body:has(option[value="Jaipur"]:checked) .card:not(:has(img[alt="Jaipur"])),
+body:has(option[value="Kashmir"]:checked) .card:not(:has(img[alt="Kashmir"])),
+body:has(option[value="Shimla"]:checked) .card:not(:has(img[alt="Shimla"])),
+body:has(option[value="Ladakh"]:checked) .card:not(:has(img[alt="Ladakh"])),
+body:has(option[value="Kerala"]:checked) .card:not(:has(img[alt="Kerala"])),
+body:has(option[value="Udaipur"]:checked) .card:not(:has(img[alt="Udaipur"])),
+body:has(option[value="Agra"]:checked) .card:not(:has(img[alt="Agra"])),
+body:has(option[value="Varanasi"]:checked) .card:not(:has(img[alt="Varanasi"])),
+body:has(option[value="Rishikesh"]:checked) .card:not(:has(img[alt="Rishikesh"])),
+body:has(option[value="Andaman"]:checked) .card:not(:has(img[alt="Andaman"])) {
+    display: none;
+}
+
+.p2,
+.p3,
+.p4 {
+    display: none;
+}
+
+body:has(option[value="2"]:checked) .p1,
+body:has(option[value="3"]:checked) .p1,
+body:has(option[value="4"]:checked) .p1 {
+    display: none;
+}
+
+body:has(option[value="2"]:checked) .p2 {
+    display: inline;
+}
+
+body:has(option[value="3"]:checked) .p3 {
+    display: inline;
+}
+
+body:has(option[value="4"]:checked) .p4 {
+    display: inline;
+}
+
+/* Trip pages */
+.trip {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    animation: upar 1s;
+}
+
+.trip img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.trip h1 {
+    margin: 15px 0 0;
+    font-size: 30px;
+}
+
+.trip h2 {
+    background: #14213d;
+    color: white;
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.trip p {
+    text-align: left;
+    padding: 10px 15px;
+    margin: 8px 0;
+    background: #f3f6fb;
+    border-left: 5px solid #ffb627;
+    transition: 0.3s;
+}
+
+.trip p:hover {
+    transform: translateX(8px);
+    background: #fff3d6;
+}
+
+.trip p:last-child {
+    background: #ffb627;
+    font-size: 20px;
+    text-align: center;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}

@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef3fb;
+    color: #14213d;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 40px;
+    background: #14213d;
+    color: white;
+}
+
+nav a {
+    color: #ffb627;
+    text-decoration: none;
+}
+
+header {
+    height: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    color: white;
+    background-color: #1d3b66;
+    background-size: cover;
+    background-position: center;
+    animation: up 1s;
+}
+
+h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+main {
+    max-width: 750px;
+    margin: auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 15px 0 30px;
+}
+
+.boxes div {
+    flex: 1;
+    min-width: 140px;
+    background: white;
+    padding: 18px;
+    border-radius: 16px;
+    border-top: 5px solid #ffb627;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+    transition: .3s;
+    animation: up 1s;
+}
+
+.boxes div:hover {
+    transform: translateY(-8px);
+}
+
+.boxes b {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.day {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: white;
+    margin: 12px 0;
+    padding: 0 16px;
+    border-radius: 40px;
+    text-align: left;
+    transition: .3s;
+    animation: up 1.2s;
+}
+
+.day span {
+    background: #14213d;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.day:hover {
+    transform: translateX(10px);
+    background: #fff3d6;
+}
+
+.total {
+    font-size: 24px;
+    font-weight: bold;
+    background: #ffb627;
+    padding: 16px;
+    border-radius: 16px;
+}
+
+.btn {
+    display: inline-block;
+    background: #14213d;
+    color: white;
+    padding: 14px 36px;
+    border-radius: 30px;
+    text-decoration: none;
+    animation: pulse 1.8s infinite;
+}
+
+@keyframes up {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+}
+
+@keyframes pulse {
+    50% {
+        transform: scale(1.08);
+    }
+}
